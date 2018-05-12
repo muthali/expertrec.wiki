@@ -15,7 +15,6 @@
 . https://www.expertrec.com/search-concepts/bigram-matching/[Search Concepts]
 . https://www.expertrec.com/search-concepts/click-through-rate/[Search Concepts]
 . https://www.expertrec.com/search-concepts/conversion-rate/[Search Concepts]
-. https://www.expertrec.com/google-site-search-alternative/[Google Site Search Alternative]
 . https://www.expertrec.com/endeca-alternative/[Endeca Alternative]
 . https://www.expertrec.com/recommendation-engine/[Recommendation Engine]
 . https://www.expertrec.com/google-search-appliance-alternative/[Google Search Appliance Alternative]
@@ -24,3 +23,5 @@
 . https://www.expertrec.com/magento-search/[Magento Search]
 . https://www.expertrec.com/wordpress-recommendation-engine/[Wordpress Recommendation Engine]
 . https://www.expertrec.com/pexels-search/[Pexels Search]
+. https://www.expertrec.com/unbxd-alternative/[Unbxd Alternative]
+. https://www.expertrec.com/google-site-search-alternative/[Google Site Search Alternative]
